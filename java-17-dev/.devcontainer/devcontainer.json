@@ -9,37 +9,37 @@
 	"mounts": [
 		{
 			"source": "${localEnv:HOME}/source",
-			"target": "/home/ubuntu/source",
+			"target": "/home/devel/source",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.ssh",
-			"target": "/home/ubuntu/.ssh",
+			"target": "/home/devel/.ssh",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.config",
-			"target": "/home/ubuntu/.config",
+			"target": "/home/devel/.config",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.cache",
-			"target": "/home/ubuntu/.cache",
+			"target": "/home/devel/.cache",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.m2",
-			"target": "/home/ubuntu/.m2",
+			"target": "/home/devel/.m2",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.copilot",
-			"target": "/home/ubuntu/.copilot",
+			"target": "/home/devel/.copilot",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.opencode",
-			"target": "/home/ubuntu/.opencode",
+			"target": "/home/devel/.opencode",
 			"type": "bind"
 		},
 		{

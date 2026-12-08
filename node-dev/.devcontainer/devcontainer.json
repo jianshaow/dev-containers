@@ -9,47 +9,47 @@
 	"mounts": [
 		{
 			"source": "${localEnv:HOME}/source",
-			"target": "/home/node/source",
+			"target": "/home/devel/source",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.ssh",
-			"target": "/home/node/.ssh",
+			"target": "/home/devel/.ssh",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.local",
-			"target": "/home/node/.local",
+			"target": "/home/devel/.local",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.config",
-			"target": "/home/node/.config",
+			"target": "/home/devel/.config",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.cache",
-			"target": "/home/node/.cache",
+			"target": "/home/devel/.cache",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.npm",
-			"target": "/home/node/.npm",
+			"target": "/home/devel/.npm",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.pnpm",
-			"target": "/home/node/.pnpm",
+			"target": "/home/devel/.pnpm",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.copilot",
-			"target": "/home/node/.copilot",
+			"target": "/home/devel/.copilot",
 			"type": "bind"
 		},
 		{
 			"source": "${localEnv:HOME}/.opencode",
-			"target": "/home/node/.opencode",
+			"target": "/home/devel/.opencode",
 			"type": "bind"
 		},
 		{
