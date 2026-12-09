@@ -8,6 +8,11 @@
 	],
 	"mounts": [
 		{
+			"source": "${localEnv:HOME}/.m2",
+			"target": "/home/devel/.m2",
+			"type": "bind"
+		},
+		{
 			"source": "${localEnv:HOME}/source",
 			"target": "/home/devel/source",
 			"type": "bind"
@@ -18,6 +23,11 @@
 			"type": "bind"
 		},
 		{
+			"source": "${localEnv:HOME}/.local",
+			"target": "/home/devel/.local",
+			"type": "bind"
+		},
+		{
 			"source": "${localEnv:HOME}/.config",
 			"target": "/home/devel/.config",
 			"type": "bind"
@@ -25,11 +35,6 @@
 		{
 			"source": "${localEnv:HOME}/.cache",
 			"target": "/home/devel/.cache",
-			"type": "bind"
-		},
-		{
-			"source": "${localEnv:HOME}/.m2",
-			"target": "/home/devel/.m2",
 			"type": "bind"
 		},
 		{

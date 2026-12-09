@@ -8,6 +8,16 @@
 	],
 	"mounts": [
 		{
+			"source": "${localEnv:HOME}/.npm",
+			"target": "/home/devel/.npm",
+			"type": "bind"
+		},
+		{
+			"source": "${localEnv:HOME}/.pnpm",
+			"target": "/home/devel/.pnpm",
+			"type": "bind"
+		},
+		{
 			"source": "${localEnv:HOME}/source",
 			"target": "/home/devel/source",
 			"type": "bind"
@@ -30,16 +40,6 @@
 		{
 			"source": "${localEnv:HOME}/.cache",
 			"target": "/home/devel/.cache",
-			"type": "bind"
-		},
-		{
-			"source": "${localEnv:HOME}/.npm",
-			"target": "/home/devel/.npm",
-			"type": "bind"
-		},
-		{
-			"source": "${localEnv:HOME}/.pnpm",
-			"target": "/home/devel/.pnpm",
 			"type": "bind"
 		},
 		{

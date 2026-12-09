@@ -21,11 +21,6 @@
 			"type": "bind"
 		},
 		{
-			"source": "${localEnv:HOME}/.config",
-			"target": "/home/devel/.config",
-			"type": "bind"
-		},
-		{
 			"source": "${localEnv:HOME}/.local",
 			"target": "/home/devel/.local",
 			"type": "bind"

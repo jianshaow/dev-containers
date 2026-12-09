@@ -21,6 +21,11 @@
 			"type": "bind"
 		},
 		{
+			"source": "${localEnv:HOME}/.local",
+			"target": "/home/devel/.local",
+			"type": "bind"
+		},
+		{
 			"source": "${localEnv:HOME}/.config",
 			"target": "/home/devel/.config",
 			"type": "bind"
@@ -28,6 +33,16 @@
 		{
 			"source": "${localEnv:HOME}/.cache",
 			"target": "/home/devel/.cache",
+			"type": "bind"
+		},
+		{
+			"source": "${localEnv:HOME}/.copilot",
+			"target": "/home/devel/.copilot",
+			"type": "bind"
+		},
+		{
+			"source": "${localEnv:HOME}/.opencode",
+			"target": "/home/devel/.opencode",
 			"type": "bind"
 		},
 		{
